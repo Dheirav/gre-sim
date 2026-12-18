@@ -1,0 +1,10 @@
+# Personal history of the first user; everyone else starts with no seen questions.
+banks/seen-seed.js
+# Impeccable runtime directories manage their own ignores; the config and briefs are committed.
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/critique/
+.impeccable/config.local.json
+__pycache__/
+.DS_Store
